@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="262" viewBox="0 0 1200 262" role="img" aria-labelledby="title desc" font-family="'Avenir Next', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"><title id="title">AI Engineer / 180</title><desc id="desc">AI Engineer / 180: 180 days from first Python to a production RAG service. Steps: Python; CS core; Math; ML; Deep learning; AI engineering; Evals; Production; Capstone.</desc><style>
+@keyframes n0 {
+  0%, 5.38% { fill: #f5f4ed; stroke: #e3e1d5; }
+  5.77%, 8.77% { fill: #ffda57; stroke: #c4960a; }
+  9.15%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t0 {
+  0%, 5.38% { fill: #5a6e67; }
+  5.77%, 8.77% { fill: #17312b; }
+  9.15%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@keyframes n1 {
+  0%, 11.54% { fill: #f5f4ed; stroke: #e3e1d5; }
+  11.92%, 14.92% { fill: #ffda57; stroke: #c4960a; }
+  15.31%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t1 {
+  0%, 11.54% { fill: #5a6e67; }
+  11.92%, 14.92% { fill: #17312b; }
+  15.31%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@keyframes n2 {
+  0%, 17.69% { fill: #f5f4ed; stroke: #e3e1d5; }
+  18.08%, 21.08% { fill: #ffda57; stroke: #c4960a; }
+  21.46%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t2 {
+  0%, 17.69% { fill: #5a6e67; }
+  18.08%, 21.08% { fill: #17312b; }
+  21.46%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@keyframes n3 {
+  0%, 23.85% { fill: #f5f4ed; stroke: #e3e1d5; }
+  24.23%, 27.23% { fill: #ffda57; stroke: #c4960a; }
+  27.62%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t3 {
+  0%, 23.85% { fill: #5a6e67; }
+  24.23%, 27.23% { fill: #17312b; }
+  27.62%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@keyframes n4 {
+  0%, 30.00% { fill: #f5f4ed; stroke: #e3e1d5; }
+  30.38%, 33.38% { fill: #ffda57; stroke: #c4960a; }
+  33.77%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t4 {
+  0%, 30.00% { fill: #5a6e67; }
+  30.38%, 33.38% { fill: #17312b; }
+  33.77%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@keyframes n5 {
+  0%, 36.15% { fill: #f5f4ed; stroke: #e3e1d5; }
+  36.54%, 39.54% { fill: #ffda57; stroke: #c4960a; }
+  39.92%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t5 {
+  0%, 36.15% { fill: #5a6e67; }
+  36.54%, 39.54% { fill: #17312b; }
+  39.92%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@keyframes n6 {
+  0%, 42.31% { fill: #f5f4ed; stroke: #e3e1d5; }
+  42.69%, 45.69% { fill: #ffda57; stroke: #c4960a; }
+  46.08%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t6 {
+  0%, 42.31% { fill: #5a6e67; }
+  42.69%, 45.69% { fill: #17312b; }
+  46.08%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@keyframes n7 {
+  0%, 48.46% { fill: #f5f4ed; stroke: #e3e1d5; }
+  48.85%, 51.85% { fill: #ffda57; stroke: #c4960a; }
+  52.23%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t7 {
+  0%, 48.46% { fill: #5a6e67; }
+  48.85%, 51.85% { fill: #17312b; }
+  52.23%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@keyframes n8 {
+  0%, 54.62% { fill: #f5f4ed; stroke: #e3e1d5; }
+  55.00%, 58.00% { fill: #ffda57; stroke: #c4960a; }
+  58.38%, 90% { fill: #d4eae2; stroke: #00917a; }
+  96%, 100% { fill: #f5f4ed; stroke: #e3e1d5; }
+}
+@keyframes t8 {
+  0%, 54.62% { fill: #5a6e67; }
+  55.00%, 58.00% { fill: #17312b; }
+  58.38%, 90% { fill: #17312b; }
+  96%, 100% { fill: #5a6e67; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .m { animation: none !important; }
+  .fx { display: none; }
+}</style><defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.25" fill="#dedcd0"/></pattern></defs><rect x="0.75" y="0.75" width="1198.5" height="260.5" rx="16" fill="#f5f4ed" stroke="#d2d0c2" stroke-width="1.5"/><rect x="0.75" y="0.75" width="1198.5" height="260.5" rx="16" fill="url(#dots)"/><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#9fb0a9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><text x="36" y="62" font-size="34" font-weight="700" fill="#17312b" letter-spacing="-0.4">AI Engineer / 180</text><text x="1164" y="62" font-size="16" font-weight="600" fill="#00735f" text-anchor="end">Next.js, Pyodide, Supabase</text><text x="36" y="94" font-size="19" fill="#5a6e67">180 days from first Python to a production RAG service</text><path d="M117.1 180.0 C133.4 180.0 133.4 180.0 149.8 180.0" fill="none" stroke="#9fb0a9" stroke-width="1.8" marker-end="url(#arrow)"/><path d="M240.7 180.0 C257.1 180.0 257.1 180.0 273.4 180.0" fill="none" stroke="#9fb0a9" stroke-width="1.8" marker-end="url(#arrow)"/><path d="M342.8 180.0 C359.1 180.0 359.1 180.0 375.5 180.0" fill="none" stroke="#9fb0a9" stroke-width="1.8" marker-end="url(#arrow)"/><path d="M432.2 180.0 C448.5 180.0 448.5 180.0 464.9 180.0" fill="none" stroke="#9fb0a9" stroke-width="1.8" marker-end="url(#arrow)"/><path d="M601.3 180.0 C617.7 180.0 617.7 180.0 634.0 180.0" fill="none" stroke="#9fb0a9" stroke-width="1.8" marker-end="url(#arrow)"/><path d="M775.6 180.0 C792.0 180.0 792.0 180.0 808.4 180.0" fill="none" stroke="#9fb0a9" stroke-width="1.8" marker-end="url(#arrow)"/><path d="M883.2 180.0 C899.5 180.0 899.5 180.0 915.9 180.0" fill="none" stroke="#9fb0a9" stroke-width="1.8" marker-end="url(#arrow)"/><path d="M1028.7 180.0 C1045.1 180.0 1045.1 180.0 1061.4 180.0" fill="none" stroke="#9fb0a9" stroke-width="1.8" marker-end="url(#arrow)"/><rect class="m" style="animation:n0 13.0s linear infinite both" x="36.0" y="158.0" width="81.1" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t0 13.0s linear infinite both" x="76.5" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">Python</text><rect class="m" style="animation:n1 13.0s linear infinite both" x="152.8" y="158.0" width="87.9" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t1 13.0s linear infinite both" x="196.7" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">CS core</text><rect class="m" style="animation:n2 13.0s linear infinite both" x="276.4" y="158.0" width="66.3" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t2 13.0s linear infinite both" x="309.6" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">Math</text><rect class="m" style="animation:n3 13.0s linear infinite both" x="378.5" y="158.0" width="53.7" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t3 13.0s linear infinite both" x="405.3" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">ML</text><rect class="m" style="animation:n4 13.0s linear infinite both" x="467.9" y="158.0" width="133.5" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t4 13.0s linear infinite both" x="534.6" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">Deep learning</text><rect class="m" style="animation:n5 13.0s linear infinite both" x="637.0" y="158.0" width="138.6" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t5 13.0s linear infinite both" x="706.3" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">AI engineering</text><rect class="m" style="animation:n6 13.0s linear infinite both" x="811.4" y="158.0" width="71.8" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t6 13.0s linear infinite both" x="847.3" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">Evals</text><rect class="m" style="animation:n7 13.0s linear infinite both" x="918.9" y="158.0" width="109.8" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t7 13.0s linear infinite both" x="973.8" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">Production</text><rect class="m" style="animation:n8 13.0s linear infinite both" x="1064.4" y="158.0" width="99.6" height="44" rx="10" fill="#d4eae2" stroke="#00917a" stroke-width="2"/><text class="m" style="animation:t8 13.0s linear infinite both" x="1114.2" y="185.8" font-size="16" font-weight="600" text-anchor="middle" fill="#17312b">Capstone</text><circle class="fx" r="5" fill="#ffda57" stroke="#c4960a" stroke-width="1" opacity="0"><animateMotion dur="13.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0877;0.1154;1" path="M117.1 180.0 C133.4 180.0 133.4 180.0 149.8 180.0"/><animate attributeName="opacity" dur="13.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0877;0.1154"/></circle><circle class="fx" r="5" fill="#ffda57" stroke="#c4960a" stroke-width="1" opacity="0"><animateMotion dur="13.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1492;0.1769;1" path="M240.7 180.0 C257.1 180.0 257.1 180.0 273.4 180.0"/><animate attributeName="opacity" dur="13.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1492;0.1769"/></circle><circle class="fx" r="5" fill="#ffda57" stroke="#c4960a" stroke-width="1" opacity="0"><animateMotion dur="13.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.2108;0.2385;1" path="M342.8 180.0 C359.1 180.0 359.1 180.0 375.5 180.0"/><animate attributeName="opacity" dur="13.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2108;0.2385"/></circle><circle class="fx" r="5" fill="#ffda57" stroke="#c4960a" stroke-width="1" opacity="0"><animateMotion dur="13.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.2723;0.3000;1" path="M432.2 180.0 C448.5 180.0 448.5 180.0 464.9 180.0"/><animate attributeName="opacity" dur="13.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2723;0.3000"/></circle><circle class="fx" r="5" fill="#ffda57" stroke="#c4960a" stroke-width="1" opacity="0"><animateMotion dur="13.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3338;0.3615;1" path="M601.3 180.0 C617.7 180.0 617.7 180.0 634.0 180.0"/><animate attributeName="opacity" dur="13.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3338;0.3615"/></circle><circle class="fx" r="5" fill="#ffda57" stroke="#c4960a" stroke-width="1" opacity="0"><animateMotion dur="13.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3954;0.4231;1" path="M775.6 180.0 C792.0 180.0 792.0 180.0 808.4 180.0"/><animate attributeName="opacity" dur="13.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3954;0.4231"/></circle><circle class="fx" r="5" fill="#ffda57" stroke="#c4960a" stroke-width="1" opacity="0"><animateMotion dur="13.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4569;0.4846;1" path="M883.2 180.0 C899.5 180.0 899.5 180.0 915.9 180.0"/><animate attributeName="opacity" dur="13.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4569;0.4846"/></circle><circle class="fx" r="5" fill="#ffda57" stroke="#c4960a" stroke-width="1" opacity="0"><animateMotion dur="13.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5185;0.5462;1" path="M1028.7 180.0 C1045.1 180.0 1045.1 180.0 1061.4 180.0"/><animate attributeName="opacity" dur="13.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5185;0.5462"/></circle></svg>

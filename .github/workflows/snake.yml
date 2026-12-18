@@ -1,0 +1,32 @@
+name: Contribution snake
+
+# Redraws the snake that eats the contribution graph, once a day and after each
+# merge to main. The images go to the "output" branch, which README.md reads.
+on:
+  schedule:
+    - cron: "40 14 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#00735f&color_dots=#e7e5d9,#c1dfd3,#7cc4af,#2fa088,#00735f
+            dist/snake-dark.svg?color_snake=#ffda57&color_dots=#16302a,#1f4d43,#16775f,#17b495,#5fdcc0
+
+      - uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
