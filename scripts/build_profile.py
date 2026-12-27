@@ -74,8 +74,11 @@ PIPELINES = [
                    ["JSONL by date", "Run manifest"], ["Rebuild README"]],
         "about": "A daily GitHub Actions job fetches 21 public feeds, from AI research to "
                  "cloud-region weather, retries what fails, and commits one date-partitioned JSONL "
-                 "file per feed.",
-        "links": [("Today's digest", f"{GITHUB}/open-data-pulse#todays-digest"),
+                 "file per feed. Its assistant answers questions about that data: Claude writes the SQL, "
+                 "code checks it before running it, and the answer links to its source records. The "
+                 "online copy answers a set of prepared questions.",
+        "links": [("Live page", "https://pranavmodem.github.io/open-data-pulse/"),
+                  ("Today's digest", f"{GITHUB}/open-data-pulse#todays-digest"),
                   ("Source", f"{GITHUB}/open-data-pulse")],
     },
 ]
@@ -89,7 +92,8 @@ PROJECTS = [
          "site": "https://pranavmodem.github.io/ads-attribution-metrics-pipeline/"},
         {"key": "open-data-pulse", "name": "open-data-pulse",
          "desc": "A scheduled daily snapshot of 21 public feeds, saved as JSONL.",
-         "tech": "Python, GitHub Actions", "repo": "open-data-pulse", "site": None},
+         "tech": "Python, GitHub Actions", "repo": "open-data-pulse",
+         "site": "https://pranavmodem.github.io/open-data-pulse/"},
         {"key": "flowforge", "name": "Flowforge",
          "desc": "Workflow previews, tenant file transfer, cost and governance checks.",
          "tech": "Python", "repo": "flowforge", "site": None},
@@ -444,10 +448,11 @@ def readme() -> str:
         "",
     ]
     for p in PIPELINES:
+        *first, last = (f"[{label}]({url})" for label, url in p["links"])
         parts += [f'<a href="{p["href"]}">{picture("pipeline-" + p["key"], p["name"] + ": " + p["subtitle"], "100%")}</a>',
                   "",
                   f'**{p["name"]}.** {p["about"]} '
-                  + " or ".join(f"[{label}]({url})" for label, url in p["links"]) + ".",
+                  + ", ".join(first) + f" or {last}.",
                   ""]
     parts += [
         "## Everything I've built",

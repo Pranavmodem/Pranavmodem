@@ -15,7 +15,7 @@ Each one is drawn as the steps it runs, in order.
 
 <a href="https://github.com/Pranavmodem/open-data-pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-open-data-pulse-dark.svg"><img src="assets/pipeline-open-data-pulse-light.svg" width="100%" alt="open-data-pulse: A snapshot of 21 public feeds, scheduled daily"></picture></a>
 
-**open-data-pulse.** A daily GitHub Actions job fetches 21 public feeds, from AI research to cloud-region weather, retries what fails, and commits one date-partitioned JSONL file per feed. [Today's digest](https://github.com/Pranavmodem/open-data-pulse#todays-digest) or [Source](https://github.com/Pranavmodem/open-data-pulse).
+**open-data-pulse.** A daily GitHub Actions job fetches 21 public feeds, from AI research to cloud-region weather, retries what fails, and commits one date-partitioned JSONL file per feed. Its assistant answers questions about that data: Claude writes the SQL, code checks it before running it, and the answer links to its source records. The online copy answers a set of prepared questions. [Live page](https://pranavmodem.github.io/open-data-pulse/), [Today's digest](https://github.com/Pranavmodem/open-data-pulse#todays-digest) or [Source](https://github.com/Pranavmodem/open-data-pulse).
 
 ## Everything I've built
 
