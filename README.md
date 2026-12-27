@@ -19,7 +19,7 @@ Each one is drawn as the steps it runs, in order.
 
 ## Everything I've built
 
-A filled square means the source is public and an outlined one means it's private. A yellow square means there's a live site.
+A filled square means the source is public and an outlined one means it's private. A blue square means there's a live site.
 
 ### Data pipelines
 

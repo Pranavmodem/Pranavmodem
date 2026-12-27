@@ -24,21 +24,21 @@ GITHUB = "https://github.com/Pranavmodem"
 
 SANS = "'Avenir Next', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
 
-# Rondovo's palette: Cloud paper, Royal green and Sun yellow, plus an ink for text.
+# Neutral panels close to GitHub's own background, with one blue ("live") for the active step and live sites.
 THEMES = {
     "light": {
-        "bg": "#f5f4ed", "dot": "#dedcd0", "ink": "#17312b", "muted": "#5a6e67",
-        "mist": "#e3e1d5", "rule": "#d2d0c2", "edge": "#9fb0a9",
-        "royal": "#00917a", "royal_ink": "#00735f", "tint": "#d4eae2",
-        "sun": "#ffda57", "sun_edge": "#c4960a", "on_sun": "#17312b",
-        "levels": ("#e7e5d9", "#d8e8e0", "#c1dfd3"),
+        "bg": "#f6f8fa", "ink": "#1b2733", "muted": "#57606a",
+        "mist": "#d9e0e7", "rule": "#d0d7de", "edge": "#8c98a4",
+        "main": "#27496d", "main_ink": "#27496d", "tint": "#e3ebf4",
+        "live": "#2f6fde", "live_edge": "#2f6fde", "on_live": "#ffffff",
+        "levels": ("#eceff3", "#e4e9ef", "#d6dfe9"),
     },
     "dark": {
-        "bg": "#0e2420", "dot": "#1b3833", "ink": "#f5f4ed", "muted": "#a3b8b0",
-        "mist": "#1c3832", "rule": "#29483f", "edge": "#4c6c63",
-        "royal": "#17b495", "royal_ink": "#5fdcc0", "tint": "#124139",
-        "sun": "#ffda57", "sun_edge": "#ffda57", "on_sun": "#17312b",
-        "levels": ("#16302a", "#1a3b34", "#1f473e"),
+        "bg": "#151b23", "ink": "#e6edf3", "muted": "#9aa7b4",
+        "mist": "#2b3541", "rule": "#303a46", "edge": "#5b6876",
+        "main": "#8fb0d6", "main_ink": "#a9c4e4", "tint": "#203046",
+        "live": "#2f6fde", "live_edge": "#6ba0f5", "on_live": "#ffffff",
+        "levels": ("#1a212b", "#202934", "#283443"),
     },
 }
 
@@ -204,12 +204,8 @@ def svg_open(w: int, h: int, title: str, desc: str) -> str:
 def paper(w: int, h: int, t: dict, radius: int, border: bool = False, margin: float = 0) -> str:
     stroke = f' stroke="{t["rule"]}" stroke-width="1.5"' if border else ""
     inset = margin + (0.75 if border else 0)
-    return (f'<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">'
-            f'<circle cx="3" cy="3" r="1.25" fill="{t["dot"]}"/></pattern></defs>'
-            f'<rect x="{inset}" y="{inset}" width="{w - 2 * inset}" height="{h - 2 * inset}" rx="{radius}" '
-            f'fill="{t["bg"]}"{stroke}/>'
-            f'<rect x="{inset}" y="{inset}" width="{w - 2 * inset}" height="{h - 2 * inset}" rx="{radius}" '
-            f'fill="url(#dots)"/>')
+    return (f'<rect x="{inset}" y="{inset}" width="{w - 2 * inset}" height="{h - 2 * inset}" rx="{radius}" '
+            f'fill="{t["bg"]}"{stroke}/>')
 
 
 def hero(t: dict) -> str:
@@ -244,33 +240,33 @@ def hero(t: dict) -> str:
 .band {{ animation: sweep 10s cubic-bezier(.35,0,.35,1) .1s infinite both; }}
 .task {{ opacity: 0; animation: task 9s ease-in-out infinite both; }}
 @keyframes fadein {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
-@keyframes boot {{ 0% {{ fill: {t['mist']}; }} 35% {{ fill: {t['sun']}; }} 100% {{ fill: {t['royal']}; }} }}
+@keyframes boot {{ 0% {{ fill: {t['main']}; }} 35% {{ fill: {t['live']}; }} 100% {{ fill: {t['main']}; }} }}
 @keyframes sweep {{ 0% {{ transform: translateX(0); }} 24%, 100% {{ transform: translateX({grid_w + 260}px); }} }}
 @keyframes task {{
-  0%, 72% {{ opacity: 0; fill: {t['sun']}; }}
-  76% {{ opacity: 1; fill: {t['sun']}; }}
-  84% {{ opacity: 1; fill: {t['royal']}; }}
-  95%, 100% {{ opacity: 0; fill: {t['royal']}; }}
+  0%, 72% {{ opacity: 0; fill: {t['live']}; }}
+  76% {{ opacity: 1; fill: {t['live']}; }}
+  84% {{ opacity: 1; fill: {t['main']}; }}
+  95%, 100% {{ opacity: 0; fill: {t['main']}; }}
 }}{REDUCED_MOTION}"""
 
     out = [svg_open(W, H, "Pranav Modem",
                     "The name Pranav Modem drawn in squares that light up as a pipeline run sweeps across "
                     "them. Senior data engineer in Dallas."),
-           f"<style>{css}</style>", paper(W, H, t, radius=22),
+           f"<style>{css}</style>", paper(W, H, t, radius=16, border=True),
            f'<defs><pattern id="cells" x="{x0}" y="{y0}" width="{pitch}" height="{pitch}" '
            f'patternUnits="userSpaceOnUse"><rect width="{size}" height="{size}" rx="2.5" fill="#fff"/>'
            f'</pattern><mask id="grid" maskUnits="userSpaceOnUse" x="0" y="0" width="{W}" height="{H}">'
            f'<rect x="{x0}" y="{y0}" width="{grid_w}" height="{grid_h}" fill="url(#cells)"/></mask>'
-           f'<linearGradient id="band"><stop offset="0" stop-color="{t["sun"]}" stop-opacity="0"/>'
-           f'<stop offset=".5" stop-color="{t["sun"]}" stop-opacity=".95"/>'
-           f'<stop offset="1" stop-color="{t["sun"]}" stop-opacity="0"/></linearGradient></defs>']
+           f'<linearGradient id="band"><stop offset="0" stop-color="{t["live"]}" stop-opacity="0"/>'
+           f'<stop offset=".5" stop-color="{t["live"]}" stop-opacity=".95"/>'
+           f'<stop offset="1" stop-color="{t["live"]}" stop-opacity="0"/></linearGradient></defs>']
 
     out.append('<g class="m bg">')
     for level, cells in by_level.items():
         out.append(f'<g fill="{t["levels"][level]}">' + "".join(cell(c, r) for c, r in cells) + "</g>")
     out.append("</g>")
 
-    out.append(f'<g fill="{t["royal"]}">')
+    out.append(f'<g fill="{t["main"]}">')
     for c, r in sorted(lit):
         out.append(cell(c, r, f' class="m lit" style="animation-delay:{0.01 + c * 0.0263:.3f}s"'))
     out.append("</g>")
@@ -280,7 +276,7 @@ def hero(t: dict) -> str:
 
     background = by_level[0] + by_level[1] + by_level[2]
     out.append("<g>")
-    for c, r in rng.sample(background, 20):
+    for c, r in rng.sample(background, 12):
         out.append(cell(c, r, f' class="m fx task" style="animation-duration:{rng.uniform(7, 12):.1f}s;'
                               f'animation-delay:{rng.uniform(2.5, 13):.1f}s"'))
     out.append("</g>")
@@ -327,13 +323,13 @@ def pipeline(t: dict, p: dict) -> str:
         frames.append(f"""
 @keyframes n{k} {{
   0%, {pct(s)} {{ fill: {t['bg']}; stroke: {t['mist']}; }}
-  {pct(s + .05)}, {pct(s + run)} {{ fill: {t['sun']}; stroke: {t['sun_edge']}; }}
-  {pct(s + run + .05)}, 90% {{ fill: {t['tint']}; stroke: {t['royal']}; }}
+  {pct(s + .05)}, {pct(s + run)} {{ fill: {t['live']}; stroke: {t['live_edge']}; }}
+  {pct(s + run + .05)}, 90% {{ fill: {t['tint']}; stroke: {t['main']}; }}
   96%, 100% {{ fill: {t['bg']}; stroke: {t['mist']}; }}
 }}
 @keyframes t{k} {{
   0%, {pct(s)} {{ fill: {t['muted']}; }}
-  {pct(s + .05)}, {pct(s + run)} {{ fill: {t['on_sun']}; }}
+  {pct(s + .05)}, {pct(s + run)} {{ fill: {t['on_live']}; }}
   {pct(s + run + .05)}, 90% {{ fill: {t['ink']}; }}
   96%, 100% {{ fill: {t['muted']}; }}
 }}""")
@@ -347,7 +343,7 @@ def pipeline(t: dict, p: dict) -> str:
            f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>',
            f'<text x="{pad}" y="62" font-size="34" font-weight="700" fill="{t["ink"]}" '
            f'letter-spacing="-0.4">{escape(p["name"])}</text>',
-           f'<text x="{W - pad}" y="62" font-size="16" font-weight="600" fill="{t["royal_ink"]}" '
+           f'<text x="{W - pad}" y="62" font-size="16" font-weight="600" fill="{t["main_ink"]}" '
            f'text-anchor="end">{escape(p["tech"])}</text>',
            f'<text x="{pad}" y="94" font-size="19" fill="{t["muted"]}">{escape(p["subtitle"])}</text>']
 
@@ -364,7 +360,7 @@ def pipeline(t: dict, p: dict) -> str:
             ka = (starts[a["k"]] + run) / T
             kb = starts[b["k"]] / T
             packets.append(
-                f'<circle class="fx" r="5" fill="{t["sun"]}" stroke="{t["sun_edge"]}" stroke-width="1" '
+                f'<circle class="fx" r="5" fill="{t["live"]}" stroke="{t["live_edge"]}" stroke-width="1" '
                 f'opacity="0"><animateMotion dur="{T}s" repeatCount="indefinite" calcMode="linear" '
                 f'keyPoints="0;0;1;1" keyTimes="0;{ka:.4f};{kb:.4f};1" path="{d}"/>'
                 f'<animate attributeName="opacity" dur="{T}s" repeatCount="indefinite" calcMode="discrete" '
@@ -374,7 +370,7 @@ def pipeline(t: dict, p: dict) -> str:
         k, x, y, w = node["k"], node["x"], node["y"], node["w"]
         out.append(f'<rect class="m" style="animation:n{k} {T}s linear infinite both" x="{x:.1f}" '
                    f'y="{y - nh / 2:.1f}" width="{w:.1f}" height="{nh}" rx="10" fill="{t["tint"]}" '
-                   f'stroke="{t["royal"]}" stroke-width="2"/>')
+                   f'stroke="{t["main"]}" stroke-width="2"/>')
         out.append(f'<text class="m" style="animation:t{k} {T}s linear infinite both" x="{x + w / 2:.1f}" '
                    f'y="{y + fs * 0.36:.1f}" font-size="{fs}" font-weight="600" text-anchor="middle" '
                    f'fill="{t["ink"]}">{escape(node["label"])}</text>')
@@ -401,18 +397,18 @@ def tile(t: dict, p: dict) -> str:
         out.append(f'<text x="{pad}" y="{y}" font-size="17" fill="{t["muted"]}">{escape(line)}</text>')
         y += 24
 
-    out.append(f'<text x="{pad}" y="{H - 58}" font-size="15" font-weight="600" fill="{t["royal_ink"]}">'
+    out.append(f'<text x="{pad}" y="{H - 58}" font-size="15" font-weight="600" fill="{t["main_ink"]}">'
                f'{escape(p["tech"])}</text>')
 
     marks = [("Public source", "filled") if p["repo"] else ("Private source", "outline")]
     if p["site"]:
-        marks.append(("Live site", "sun"))
+        marks.append(("Live site", "live"))
     x = pad
     for label, style in marks:
         if style == "filled":
-            sq = f'fill="{t["royal"]}"'
-        elif style == "sun":
-            sq = f'fill="{t["sun"]}" stroke="{t["sun_edge"]}" stroke-width="1"'
+            sq = f'fill="{t["main"]}"'
+        elif style == "live":
+            sq = f'fill="{t["live"]}" stroke="{t["live_edge"]}" stroke-width="1"'
         else:
             sq = f'fill="none" stroke="{t["muted"]}" stroke-width="1.6"'
         out.append(f'<rect x="{x + 0.8}" y="{H - 44.2}" width="11" height="11" rx="2.5" {sq}/>')
@@ -458,7 +454,7 @@ def readme() -> str:
         "## Everything I've built",
         "",
         "A filled square means the source is public and an outlined one means it's private. "
-        "A yellow square means there's a live site.",
+        "A blue square means there's a live site.",
         "",
     ]
     for i, (lane, projects) in enumerate(PROJECTS):
