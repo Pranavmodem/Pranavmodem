@@ -48,7 +48,7 @@ REDUCED_MOTION = """
   .fx { display: none; }
 }"""
 
-# The four projects drawn as pipelines. Each stage is a list of steps that run side by side.
+# The projects drawn as pipelines. Each stage is a list of steps that run side by side.
 PIPELINES = [
     {
         "key": "ads-attribution",
@@ -67,42 +67,16 @@ PIPELINES = [
     {
         "key": "open-data-pulse",
         "name": "open-data-pulse",
-        "subtitle": "A snapshot of 21 public feeds, committed every day",
+        "subtitle": "A snapshot of 21 public feeds, scheduled daily",
         "tech": "Python, GitHub Actions",
         "href": f"{GITHUB}/open-data-pulse",
         "stages": [["21 public feeds"], ["Fetch in parallel"], ["Retry failures"],
                    ["JSONL by date", "Run manifest"], ["Rebuild README"]],
-        "about": "Every morning a GitHub Actions job fetches 21 public feeds, from AI research to "
+        "about": "A daily GitHub Actions job fetches 21 public feeds, from AI research to "
                  "cloud-region weather, retries what fails, and commits one date-partitioned JSONL "
                  "file per feed.",
         "links": [("Today's digest", f"{GITHUB}/open-data-pulse#todays-digest"),
                   ("Source", f"{GITHUB}/open-data-pulse")],
-    },
-    {
-        "key": "eli5code",
-        "name": "ELI5Code",
-        "subtitle": "Algorithms explained twice, then practiced in the browser",
-        "tech": "Next.js, Supabase, Pyodide",
-        "href": "https://www.eli5code.com",
-        "stages": [["Plain analogy", "Technical version"], ["Step-through visualizer"],
-                   ["Practice editor"], ["Quiz"]],
-        "about": "A data structures and algorithms course. Every lesson has a plain-analogy version "
-                 "and a technical version behind one toggle, a visualizer, and a practice editor "
-                 "that runs Python or JavaScript in the browser.",
-        "links": [("eli5code.com", "https://www.eli5code.com"), ("Source", f"{GITHUB}/Eli5Code")],
-    },
-    {
-        "key": "ai-engineer-180",
-        "name": "AI Engineer / 180",
-        "subtitle": "180 days from first Python to a production RAG service",
-        "tech": "Next.js, Pyodide, Supabase",
-        "href": "https://roadmap-to-ai-engineer.vercel.app",
-        "stages": [["Python"], ["CS core"], ["Math"], ["ML"], ["Deep learning"], ["AI engineering"],
-                   ["Evals"], ["Production"], ["Capstone"]],
-        "about": "A 180-day path in nine phases. Each day has a lesson, code that runs in the browser, "
-                 "a quiz and flashcards on a spaced-repetition schedule.",
-        "links": [("Live site", "https://roadmap-to-ai-engineer.vercel.app"),
-                  ("Source", f"{GITHUB}/Roadmap_to_AI_Engineer")],
     },
 ]
 
@@ -114,7 +88,7 @@ PROJECTS = [
          "tech": "Python, dbt, DuckDB, Airflow", "repo": "ads-attribution-metrics-pipeline",
          "site": "https://pranavmodem.github.io/ads-attribution-metrics-pipeline/"},
         {"key": "open-data-pulse", "name": "open-data-pulse",
-         "desc": "A daily snapshot of 21 public feeds, committed as JSONL.",
+         "desc": "A scheduled daily snapshot of 21 public feeds, saved as JSONL.",
          "tech": "Python, GitHub Actions", "repo": "open-data-pulse", "site": None},
         {"key": "flowforge", "name": "Flowforge",
          "desc": "Workflow previews, tenant file transfer, cost and governance checks.",
@@ -126,7 +100,7 @@ PROJECTS = [
          "desc": "Resale price estimates from a listing's title, category and condition.",
          "tech": "Python", "repo": "pricecraft", "site": None},
         {"key": "ad-metrics", "name": "Ad metrics prototype",
-         "desc": "My first take on ad attribution, with SQL models and a D3 dashboard.",
+         "desc": "An early take on ad attribution: SQL models and a dashboard mockup.",
          "tech": "Python, SQL, D3.js", "repo": "ads-metrics-portfolio", "site": None},
     ]),
     ("Learning", [
@@ -277,7 +251,7 @@ def hero(t: dict) -> str:
 
     out = [svg_open(W, H, "Pranav Modem",
                     "The name Pranav Modem drawn in squares that light up as a pipeline run sweeps across "
-                    "them. Big data engineer in Dallas."),
+                    "them. Senior data engineer in Dallas."),
            f"<style>{css}</style>", paper(W, H, t, radius=22),
            f'<defs><pattern id="cells" x="{x0}" y="{y0}" width="{pitch}" height="{pitch}" '
            f'patternUnits="userSpaceOnUse"><rect width="{size}" height="{size}" rx="2.5" fill="#fff"/>'
@@ -309,9 +283,9 @@ def hero(t: dict) -> str:
 
     ty = y0 + grid_h + 62
     out.append(f'<text x="{x0}" y="{ty}" font-size="34" font-weight="700" fill="{t["ink"]}" '
-               f'letter-spacing="-0.4">Big data engineer in Dallas.</text>')
-    out.append(f'<text x="{x0}" y="{ty + 40}" font-size="20" fill="{t["muted"]}">Audience-data pipelines '
-               f'at work. Learning tools, games and AI agents after hours.</text>')
+               f'letter-spacing="-0.4">Senior data engineer in Dallas.</text>')
+    out.append(f'<text x="{x0}" y="{ty + 40}" font-size="20" fill="{t["muted"]}">I build data platforms '
+               f'and production AI systems.</text>')
     out.append("</svg>")
     return "".join(out)
 
@@ -453,19 +427,20 @@ def picture(name: str, alt: str, width: str) -> str:
 def readme() -> str:
     parts = [
         "<!-- Generated by scripts/build_profile.py. Edit that file, then run it. -->",
-        picture("hero", "Pranav Modem. Big data engineer in Dallas. The name is drawn in squares that "
+        picture("hero", "Pranav Modem. Senior data engineer in Dallas. The name is drawn in squares that "
                 "light up as a pipeline run sweeps across them.", "100%"),
         "",
-        "I'm a big data engineer at inMarket, where I own an audience-data delivery platform: Databricks "
-        "and Delta Lake pipelines, their orchestration, and keeping them reliable. Before that I was a data "
-        "engineer at Capital One, and I have an M.S. in Data Science from the University of North Texas.",
+        "I'm a senior data engineer in Dallas. I build data platforms and production AI systems. My current "
+        "work is audience data delivery: pipelines on Databricks, Delta Lake, BigQuery and Airflow, and the "
+        "checks that keep them reliable. Before that I was a data engineer at Capital One, and I have an M.S. "
+        "in Data Science from the University of North Texas.",
         "",
-        "On my own time I build learning tools, games and AI agents, and ship them end to end. Find me at "
+        "I build with Claude Code, and I design, review and test what ships. Find me at "
         "[pranavmodem.com](https://pranavmodem.com) or on [LinkedIn](https://linkedin.com/in/pranavmodem).",
         "",
-        "## How four of them work",
+        "## Two data pipelines, step by step",
         "",
-        "Each project is drawn as the steps it runs, in order.",
+        "Each one is drawn as the steps it runs, in order.",
         "",
     ]
     for p in PIPELINES:
@@ -481,22 +456,17 @@ def readme() -> str:
         "A yellow square means there's a live site.",
         "",
     ]
-    for lane, projects in PROJECTS:
+    for i, (lane, projects) in enumerate(PROJECTS):
+        if i == 1:
+            parts += ["<details>", "<summary>Side projects: learning tools, games, apps and agents</summary>", ""]
         parts += [f"### {lane}", "", "<p>"]
         for p in projects:
             img = picture("tile-" + p["key"], f'{p["name"]}: {p["desc"]}', "32%")
             href = f'{GITHUB}/{p["repo"]}' if p["repo"] else p["site"]
             parts.append(f'<a href="{href}">{img}</a>' if href else img)
         parts += ["</p>", ""]
+    parts += ["</details>", ""]
     parts += [
-        "## Commit history",
-        "",
-        "<picture>"
-        '<source media="(prefers-color-scheme: dark)" '
-        'srcset="https://raw.githubusercontent.com/Pranavmodem/Pranavmodem/output/snake-dark.svg">'
-        '<img src="https://raw.githubusercontent.com/Pranavmodem/Pranavmodem/output/snake-light.svg" '
-        'width="100%" alt="A snake eating my GitHub contribution graph."></picture>',
-        "",
         "## Tools I use most",
         "",
         "- **Data:** PySpark, SQL, Databricks, Delta Lake, Airflow, Kafka, BigQuery, dbt",
